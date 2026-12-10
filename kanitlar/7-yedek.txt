@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 gozdeece gozdeece 498 Dec 10 15:28 kulup-2026-12-10.tar.gz
+drwxrwxr-x gozdeece/kulup    0 2026-12-10 15:18 srv/kulup/
+-rw-r--r-- gozdeece/gozdeece 470 2026-12-10 15:25 srv/kulup/index.html
