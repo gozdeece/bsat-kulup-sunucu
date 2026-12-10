@@ -1,0 +1,2 @@
+*/5 * * * * /home/gozdeece/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 gozdeece gozdeece 539 Dec 10 15:18 duyuru.sh

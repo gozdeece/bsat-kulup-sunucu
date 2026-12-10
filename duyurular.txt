@@ -1,0 +1,4 @@
+12 Aralık: Linux Temelleri ve Terminal Atölyesi, B Blok 204
+16 Aralık: Git ve GitHub ile Ekip Çalışması Semineri
+19 Aralık: Dönem Sonu Kulüp Tanışma ve Kahve Buluşması
+22 Aralık: Veri Analizi Kariyer Söyleşisi
