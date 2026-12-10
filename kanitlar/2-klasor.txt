@@ -1,0 +1,2 @@
+drwxrwxr-x 2 gozdeece kulup 4096 Dec 10 15:03 /srv/kulup
+kulup:x:1001:gozdeece
